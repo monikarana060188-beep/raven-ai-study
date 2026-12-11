@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b18">
+<title>RAVEN AI STUDY — Learn Without Limits</title>
+<style>
+:root{--bg:#090b18;--panel:#12162a;--panel2:#191e36;--text:#f5f6ff;--muted:#a8afc8;--purple:#9b7bff;--cyan:#55e6e0;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#282052 0,transparent 30%),radial-gradient(circle at 0% 30%,#102b40 0,transparent 28%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,11,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.08em}.mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--purple),#4e55d9);display:grid;place-items:center;box-shadow:0 8px 30px #7860ff55;font-size:22px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.22em;margin-top:2px}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.btn{border:0;border-radius:13px;padding:13px 19px;background:linear-gradient(110deg,#9270ff,#626df4);color:white;font-weight:800;cursor:pointer;box-shadow:0 8px 24px #725cff35}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.btn.secondary{background:#ffffff0b;border:1px solid var(--line);box-shadow:none}
+.hero{padding:86px 0 70px;display:grid;grid-template-columns:1.08fr .92fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#c8baff;border:1px solid #9b7bff55;background:#9b7bff13;padding:8px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.1em}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-.055em;margin:22px 0}h1 span{background:linear-gradient(90deg,#c5b5ff,#65e9e2);background-clip:text;color:transparent}.lead{color:var(--muted);font-size:17px;line-height:1.8;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.trust{display:flex;gap:24px;margin-top:32px;color:var(--muted);font-size:12px}.trust b{color:white;font-size:16px;display:block;margin-bottom:3px}
+.visual{position:relative;min-height:400px;display:grid;place-items:center}.orb{width:min(350px,78vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#b3a2ff 0,#7d68e9 13%,#34366e 42%,#151b37 70%);box-shadow:0 0 90px #7764ff45,inset -25px -30px 70px #060916;display:grid;place-items:center;position:relative}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #b4a6ff55;border-radius:50%;inset:-24px;transform:rotate(-25deg) scaleY(.38)}.orb:after{inset:-48px;transform:rotate(30deg) scaleY(.35);border-color:#55e6e055}.raven{font-size:118px;filter:drop-shadow(0 15px 25px #080817)}.float{position:absolute;background:#171c34dd;border:1px solid var(--line);border-radius:15px;padding:13px 16px;box-shadow:0 15px 35px #0005;font-size:13px}.float strong{display:block;margin-bottom:4px}.f1{top:35px;right:0}.f2{bottom:42px;left:0}.f3{bottom:4px;right:22px}
+section{padding:66px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.kicker{color:var(--cyan);font-size:11px;letter-spacing:.2em;font-weight:900}.section-head h2{font-size:clamp(29px,4vw,43px);letter-spacing:-.04em;margin:12px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#171c34,#101427);border:1px solid var(--line);border-radius:20px;padding:24px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#9b7bff77}.ico{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:#9b7bff1d;color:#c8baff;font-size:23px;margin-bottom:18px}.card h3{margin:0 0 9px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+.lab{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:stretch}.lab-intro{background:linear-gradient(145deg,#292052,#151a31);border:1px solid var(--line);border-radius:22px;padding:28px}.lab-intro h2{font-size:32px;line-height:1.12;margin:12px 0}.lab-intro p{color:var(--muted);line-height:1.75}.pill{display:inline-block;background:#ffffff10;border:1px solid var(--line);border-radius:99px;padding:7px 10px;color:#d9d3ff;font-size:11px;font-weight:800}
+.demo{background:#11162a;border:1px solid #9b7bff55;border-radius:22px;padding:25px;box-shadow:0 20px 60px #0004}.demo-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.demo-top b{font-size:17px}.live{color:var(--cyan);font-size:11px;font-weight:800}.field{margin:13px 0}.field label{display:block;color:#c6cbe0;font-size:12px;font-weight:800;margin-bottom:8px}.field input,.field select{width:100%;padding:14px 15px;background:#090d1d;border:1px solid var(--line);border-radius:12px;color:white;font:inherit;outline:none}.field input:focus,.field select:focus{border-color:var(--purple)}.demo .btn{width:100%;margin-top:6px}.output{margin-top:18px;background:#090d1d;border:1px solid var(--line);border-radius:14px;padding:17px;min-height:110px;color:#dce1f7;line-height:1.7;font-size:14px;white-space:pre-wrap}.output strong{color:#c8baff}
+.steps{counter-reset:step}.step{display:flex;gap:16px;align-items:flex-start}.num{flex:0 0 38px;height:38px;border-radius:12px;background:#9b7bff22;color:#c8baff;display:grid;place-items:center;font-weight:900}.step h3{margin:2px 0 6px;font-size:16px}.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}.steps-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.note{margin-top:18px;padding:13px 15px;border-radius:12px;background:#55e6e00d;border:1px solid #55e6e033;color:#bcecea;font-size:12px;line-height:1.6}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:58px;gap:20px}.visual{min-height:330px}.grid{grid-template-columns:1fr}.lab{grid-template-columns:1fr}.steps-grid{grid-template-columns:1fr}.trust{gap:14px}.f1{right:0}.f2{left:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="mark">R</span><span>RAVEN <span style="color:#b9a5ff">TECHNOLOGIES</span><small>LEARN • BUILD • INNOVATE</small></span></a>
+  <nav class="navlinks"><a href="#features">Features</a><a href="#demo">Try the demo</a><a href="#roadmap">Roadmap</a></nav>
+  <a class="btn secondary" href="#demo">Try RAVEN AI</a>
+</div></header>
+<main>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> THE FUTURE OF LEARNING STARTS HERE</div>
+    <h1>Understand more.<br><span>Learn smarter.</span></h1>
+    <p class="lead">Meet RAVEN AI STUDY — a friendly learning companion designed to make tricky topics easier to understand, one clear explanation at a time.</p>
+    <div class="hero-actions"><a class="btn" href="#demo">Explore the demo →</a><a class="btn secondary" href="#features">Discover features</a></div>
+    <div class="trust"><div><b>01</b>Simple explanations</div><div><b>02</b>Curious minds first</div><div><b>03</b>Learn at your pace</div></div>
+  </div>
+  <div class="visual"><div class="orb"><div class="raven">🪶</div></div><div class="float f1"><strong>✦ Easy learning</strong><span style="color:#a8afc8">Complex → simple</span></div><div class="float f2"><strong>◎ Your study buddy</strong><span style="color:#a8afc8">Explore any topic</span></div><div class="float f3"><strong>⚡ RAVEN AI</strong></div></div>
+</div>
+<section id="features"><div class="wrap">
+  <div class="section-head"><div class="kicker">BUILT FOR CURIOUS MINDS</div><h2>Learning tools that make sense</h2><p>A simple starting point for students who want to understand concepts, practise and grow their confidence.</p></div>
+  <div class="grid">
+    <article class="card"><div class="ico">✧</div><h3>Topic Explainer</h3><p>Turn a topic into a clear, beginner-friendly explanation with simple examples.</p></article>
+    <article class="card"><div class="ico">⌗</div><h3>Step-by-step Maths</h3><p>Learn the method behind a maths problem instead of only seeing the final answer.</p></article>
+    <article class="card"><div class="ico">✓</div><h3>Practice Quizzes</h3><p>Check what you understand with short practice questions and helpful feedback.</p></article>
+  </div>
+</div></section>
+<section id="demo"><div class="wrap">
+  <div class="section-head"><div class="kicker">TRY THE FIRST FEATURE</div><h2>RAVEN AI Topic Explainer</h2><p>Type a topic below and see a sample explanation. This first prototype works with built-in examples.</p></div>
+  <div class="lab">
+    <div class="lab-intro"><span class="pill">PROTOTYPE 1.0</span><h2>Big questions.<br>Clear answers.</h2><p>Choose a topic you are curious about. RAVEN will show a short explanation in your selected language.</p><div class="note">This is a learning demo, not a live AI service. Its sample answers are stored in the webpage. A real AI connection can be added later with safe adult supervision.</div></div>
+    <div class="demo">
+      <div class="demo-top"><b>✦ Ask RAVEN</b><span class="live">● DEMO MODE</span></div>
+      <div class="field"><label for="topic">WHAT DO YOU WANT TO LEARN?</label><input id="topic" placeholder="Try: black hole, solar system..." maxlength="80"></div>
+      <div class="field"><label for="language">CHOOSE YOUR LANGUAGE</label><select id="language"><option value="Hindi">Hindi</option><option value="English">English</option><option value="Hinglish">Hinglish</option></select></div>
+      <button class="btn" id="explain">Explain my topic ✨</button>
+      <div class="output" id="result" aria-live="polite">Your explanation will appear here. Start with “Black hole” or “Solar system”.</div>
+    </div>
+  </div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+  <div class="section-head"><div class="kicker">THE BUILD JOURNEY</div><h2>Small steps. Real progress.</h2><p>RAVEN starts as a simple prototype and improves through learning, testing and feedback.</p></div>
+  <div class="steps-grid">
+    <div class="step"><div class="num">01</div><div><h3>Build the basics</h3><p>Learn HTML, CSS and JavaScript while improving this mobile-friendly website.</p></div></div>
+    <div class="step"><div class="num">02</div><div><h3>Add more lessons</h3><p>Create and check age-appropriate explanations for more school topics.</p></div></div>
+    <div class="step"><div class="num">03</div><div><h3>Test with care</h3><p>Ask a parent or teacher to review answers for clarity and accuracy.</p></div></div>
+    <div class="step"><div class="num">04</div><div><h3>Explore real AI</h3><p>With a parent’s help, learn how a secure AI service could power future versions.</p></div></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><b style="color:white;letter-spacing:.1em">RAVEN TECHNOLOGIES</b><br>Making learning simple with technology.</div><div>Student-built concept • Prototype v1.0<br>© RAVEN TECHNOLOGIES</div></div></footer>
+<script>
+const examples={
+ "black hole":{
+  Hindi:"ब्लैक होल अंतरिक्ष का एक ऐसा क्षेत्र है जहाँ गुरुत्वाकर्षण बहुत शक्तिशाली होता है। इसके घटना क्षितिज के अंदर से प्रकाश भी बाहर नहीं निकल सकता। वैज्ञानिक इनके बारे में आसपास के पदार्थ और प्रकाश पर पड़ने वाले प्रभावों को देखकर सीखते हैं।",
+  English:"A black hole is a region of space where gravity is extremely strong. Beyond its event horizon, even light cannot escape. Scientists study black holes by observing how they affect nearby stars, gas and light.",
+  Hinglish:"Black hole space ka ek region hota hai jahan gravity bahut strong hoti hai. Event horizon ke andar se light bhi bahar nahi aa sakti. Scientists aas-paas ke stars aur gas par iska effect dekhkar black holes ko study karte hain."
+ },
+ "solar system":{
+  Hindi:"सौरमंडल में सूर्य और वे सभी ग्रह, चंद्रमा तथा छोटे खगोलीय पिंड शामिल हैं जो सूर्य के गुरुत्वाकर्षण से जुड़े हैं। पृथ्वी भी इसी सौरमंडल का एक ग्रह है।",
+  English:"The Solar System includes the Sun and the planets, moons and smaller objects held by the Sun’s gravity. Earth is one of the planets in our Solar System.",
+  Hinglish:"Solar System mein Sun aur uske gravity se jude planets, moons aur chhote space objects aate hain. Earth bhi isi Solar System ka ek planet hai."
+ },
+ "photosynthesis":{
+  Hindi:"प्रकाश संश्लेषण वह प्रक्रिया है जिसमें हरे पौधे सूर्य के प्रकाश की ऊर्जा का उपयोग करके पानी और कार्बन डाइऑक्साइड से अपना भोजन बनाते हैं। इस प्रक्रिया में ऑक्सीजन भी निकलती है।",
+  English:"Photosynthesis is the process plants use to make food. They use energy from sunlight, water and carbon dioxide, and oxygen is released.",
+  Hinglish:"Photosynthesis mein green plants sunlight ki energy use karke water aur carbon dioxide se apna food banate hain. Is process mein oxygen bhi release hoti hai."
+ },
+ "gravity":{
+  Hindi:"गुरुत्वाकर्षण एक आकर्षण बल है। यह वस्तुओं को एक-दूसरे की ओर खींचता है। पृथ्वी का गुरुत्वाकर्षण हमें जमीन पर बनाए रखता है।",
+  English:"Gravity is a force of attraction between objects that have mass. Earth's gravity pulls objects toward the planet and keeps us on the ground.",
+  Hinglish:"Gravity ek force hai jo mass wali objects ko ek doosre ki taraf attract karti hai. Earth ki gravity humein zameen par rakhti hai."
+ }
+};
+function explain(){
+ const topic=document.getElementById('topic').value.trim().toLowerCase();
+ const lang=document.getElementById('language').value;
+ const result=document.getElementById('result');
+ if(!topic){result.textContent="Please enter a topic first.";return;}
+ const answer=examples[topic];
+ if(answer){result.textContent=answer[lang];}
+ else{result.textContent="This topic is not in the sample library yet. Try: Black hole, Solar system, Photosynthesis or Gravity. More topics can be added as the project grows.";}
+}
+document.getElementById('explain').addEventListener('click',explain);
+document.getElementById('topic').addEventListener('keydown',e=>{if(e.key==='Enter')explain();});
+</script>
+</body>
+</html>
