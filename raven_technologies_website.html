@@ -96,13 +96,28 @@ const examples={
  }
 };
 function explain(){
- const topic=document.getElementById('topic').value.trim().toLowerCase();
- const lang=document.getElementById('language').value;
- const result=document.getElementById('result');
- if(!topic){result.textContent="Please enter a topic first.";return;}
- const answer=examples[topic];
- if(answer){result.textContent=answer[lang];}
- else{result.textContent="This topic is not in the sample library yet. Try: Black hole, Solar system, Photosynthesis or Gravity. More topics can be added as the project grows.";}
+ async function explain() {
+  const topic = document.getElementById('topic').value.trim();
+  const lang = document.getElementById('language').value;
+  const result = document.getElementById('result');
+
+  if (!topic) {
+    result.textContent = "Please enter a topic first.";
+    return;
+  }
+
+  result.textContent = "RAVEN AI is thinking...";
+
+  try {
+    const answer = await askRaven(
+      "Explain " + topic + " in " + lang + " language with examples.",
+      "explain"
+    );
+    result.textContent = answer;
+  } catch (error) {
+    result.textContent = "Error: " + error.message;
+  }
+ }
 }
 document.getElementById('explain').addEventListener('click',explain);
 document.getElementById('topic').addEventListener('keydown',e=>{if(e.key==='Enter')explain();});
